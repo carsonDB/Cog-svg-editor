@@ -1,0 +1,49 @@
+{
+  "name": "cog-svg-editor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.28.1",
+  "engines": {
+    "node": ">=24"
+  },
+  "description": "A compact browser-based SVG editor demo powered by CogCore.",
+  "license": "MIT",
+  "author": {
+    "name": "Carson Wu",
+    "email": "carsonrundb@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/carsonDB/cog-svg-editor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/carsonDB/cog-svg-editor/issues"
+  },
+  "homepage": "https://github.com/carsonDB/cog-svg-editor#readme",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build:api-specs": "cog-core build-api-specs --root . --entry src/svg/svg.api.ts --outDir src/generated/api-specs",
+    "check:api-specs": "pnpm run build:api-specs && git diff --exit-code -- src/generated/api-specs"
+  },
+  "dependencies": {
+    "cog-core": "^0.2.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "zod": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.10",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^4.7.0",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21",
+    "vitest": "^2.1.9"
+  }
+}

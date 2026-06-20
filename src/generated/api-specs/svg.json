@@ -1,0 +1,2404 @@
+{
+  "globals": [
+    {
+      "name": "svg",
+      "signature": "SvgForAI"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "src/svg/svg.api.ts#SvgAgentGlobals.<TypeLiteral:4>.svg",
+      "name": "svg",
+      "kind": "value",
+      "signature": "svg: SvgForAI",
+      "children": [
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI",
+      "name": "SvgForAI",
+      "kind": "class",
+      "signature": "SvgForAI: SvgForAI",
+      "children": [
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.arrange",
+          "relationship": "method"
+        },
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.createShape",
+          "relationship": "method"
+        },
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.createText",
+          "relationship": "method"
+        },
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.duplicateObject",
+          "relationship": "method"
+        },
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.exportSvg",
+          "relationship": "method"
+        },
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.getDocument",
+          "relationship": "method"
+        },
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.getObject",
+          "relationship": "method"
+        },
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.listObjects",
+          "relationship": "method"
+        },
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.removeObjects",
+          "relationship": "method"
+        },
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.updateAppearance",
+          "relationship": "method"
+        },
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.updateGeometry",
+          "relationship": "method"
+        },
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.updateText",
+          "relationship": "method"
+        },
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.updateTransform",
+          "relationship": "method"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.arrange",
+      "name": "arrange",
+      "kind": "method",
+      "signature": "arrange(id: string, placement: SvgPlacement): void",
+      "children": [
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.arrange.id",
+          "relationship": "param"
+        },
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.arrange.placement",
+          "relationship": "param"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgPlacement",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.arrange.id",
+      "name": "id",
+      "kind": "value",
+      "signature": "id: string",
+      "meta": {
+        "role": "param"
+      }
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.arrange.placement",
+      "name": "placement",
+      "kind": "value",
+      "signature": "placement: SvgPlacement",
+      "meta": {
+        "role": "param"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgPlacement",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgPlacement.<UnionType:4>.<TypeLiteral>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.createShape",
+      "name": "createShape",
+      "kind": "method",
+      "signature": "createShape(input: SvgShapeInput): SvgObject",
+      "children": [
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.createShape.input",
+          "relationship": "param"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>.text.<TypeLiteral:3>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgShapeInput",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgShapeInput.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.createShape.input",
+      "name": "input",
+      "kind": "value",
+      "signature": "input: SvgShapeInput",
+      "meta": {
+        "role": "param"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgShapeInput",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgShapeInput.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.createText",
+      "name": "createText",
+      "kind": "method",
+      "signature": "createText(input: SvgTextInput): SvgObject",
+      "children": [
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.createText.input",
+          "relationship": "param"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>.text.<TypeLiteral:3>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.createText.input",
+      "name": "input",
+      "kind": "value",
+      "signature": "input: SvgTextInput",
+      "meta": {
+        "role": "param"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.duplicateObject",
+      "name": "duplicateObject",
+      "kind": "method",
+      "signature": "duplicateObject(id: string): SvgObject",
+      "children": [
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.duplicateObject.id",
+          "relationship": "param"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>.text.<TypeLiteral:3>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.duplicateObject.id",
+      "name": "id",
+      "kind": "value",
+      "signature": "id: string",
+      "meta": {
+        "role": "param"
+      }
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.exportSvg",
+      "name": "exportSvg",
+      "kind": "method",
+      "signature": "exportSvg(): string"
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.getDocument",
+      "name": "getDocument",
+      "kind": "method",
+      "signature": "getDocument(): SvgDocumentSummary",
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgDocumentSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgDocumentSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.getObject",
+      "name": "getObject",
+      "kind": "method",
+      "signature": "getObject(id: string): SvgObject | null",
+      "children": [
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.getObject.id",
+          "relationship": "param"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>.text.<TypeLiteral:3>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.getObject.id",
+      "name": "id",
+      "kind": "value",
+      "signature": "id: string",
+      "meta": {
+        "role": "param"
+      }
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.listObjects",
+      "name": "listObjects",
+      "kind": "method",
+      "signature": "listObjects(filter?: SvgObjectFilter): SvgObjectSummary[]",
+      "children": [
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.listObjects.filter",
+          "relationship": "param"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectFilter",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectFilter.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.listObjects.filter",
+      "name": "filter",
+      "kind": "value",
+      "signature": "filter?: SvgObjectFilter",
+      "meta": {
+        "role": "param"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectFilter",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectFilter.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.removeObjects",
+      "name": "removeObjects",
+      "kind": "method",
+      "signature": "removeObjects(ids: string[]): void",
+      "children": [
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.removeObjects.ids",
+          "relationship": "param"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.removeObjects.ids",
+      "name": "ids",
+      "kind": "value",
+      "signature": "ids: string[]",
+      "meta": {
+        "role": "param"
+      }
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.updateAppearance",
+      "name": "updateAppearance",
+      "kind": "method",
+      "signature": "updateAppearance(id: string, appearance: Partial<SvgAppearance>): SvgObject",
+      "children": [
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.updateAppearance.appearance",
+          "relationship": "param"
+        },
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.updateAppearance.id",
+          "relationship": "param"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearanceUpdate",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>.text.<TypeLiteral:3>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.updateAppearance.appearance",
+      "name": "appearance",
+      "kind": "value",
+      "signature": "appearance: Partial<SvgAppearance>",
+      "meta": {
+        "role": "param"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearanceUpdate",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.updateAppearance.id",
+      "name": "id",
+      "kind": "value",
+      "signature": "id: string",
+      "meta": {
+        "role": "param"
+      }
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.updateGeometry",
+      "name": "updateGeometry",
+      "kind": "method",
+      "signature": "updateGeometry(id: string, geometry: SvgGeometry): SvgObject",
+      "children": [
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.updateGeometry.geometry",
+          "relationship": "param"
+        },
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.updateGeometry.id",
+          "relationship": "param"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometryUpdate",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>.text.<TypeLiteral:3>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.updateGeometry.geometry",
+      "name": "geometry",
+      "kind": "value",
+      "signature": "geometry: SvgGeometry",
+      "meta": {
+        "role": "param"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometryUpdate",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.updateGeometry.id",
+      "name": "id",
+      "kind": "value",
+      "signature": "id: string",
+      "meta": {
+        "role": "param"
+      }
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.updateText",
+      "name": "updateText",
+      "kind": "method",
+      "signature": "updateText(id: string, text: SvgTextUpdate): SvgObject",
+      "children": [
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.updateText.id",
+          "relationship": "param"
+        },
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.updateText.text",
+          "relationship": "param"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>.text.<TypeLiteral:3>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextUpdate",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextUpdate.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.updateText.id",
+      "name": "id",
+      "kind": "value",
+      "signature": "id: string",
+      "meta": {
+        "role": "param"
+      }
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.updateText.text",
+      "name": "text",
+      "kind": "value",
+      "signature": "text: SvgTextUpdate",
+      "meta": {
+        "role": "param"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextUpdate",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextUpdate.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.updateTransform",
+      "name": "updateTransform",
+      "kind": "method",
+      "signature": "updateTransform(id: string, transform: SvgTransformUpdate): SvgObject",
+      "children": [
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.updateTransform.id",
+          "relationship": "param"
+        },
+        {
+          "id": "src/svg/svgForAI.ts#SvgForAI.updateTransform.transform",
+          "relationship": "param"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>.text.<TypeLiteral:3>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransformUpdate",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransformUpdate.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.updateTransform.id",
+      "name": "id",
+      "kind": "value",
+      "signature": "id: string",
+      "meta": {
+        "role": "param"
+      }
+    },
+    {
+      "id": "src/svg/svgForAI.ts#SvgForAI.updateTransform.transform",
+      "name": "transform",
+      "kind": "value",
+      "signature": "transform: SvgTransformUpdate",
+      "meta": {
+        "role": "param"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransformUpdate",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransformUpdate.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgAppearance",
+      "name": "SvgAppearance",
+      "kind": "typeAlias",
+      "signature": "SvgAppearance: { fill: string; stroke: string; strokeWidth: number; opacity: number; }",
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>.fill",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>.opacity",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>.stroke",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>.strokeWidth",
+          "relationship": "property"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+      "name": "__type",
+      "kind": "unknown"
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>.fill",
+      "name": "fill",
+      "kind": "property",
+      "signature": "fill: string",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>.opacity",
+      "name": "opacity",
+      "kind": "property",
+      "signature": "opacity: number",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>.stroke",
+      "name": "stroke",
+      "kind": "property",
+      "signature": "stroke: string",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>.strokeWidth",
+      "name": "strokeWidth",
+      "kind": "property",
+      "signature": "strokeWidth: number",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgAppearanceUpdate",
+      "name": "SvgAppearanceUpdate",
+      "kind": "typeAlias",
+      "signature": "SvgAppearanceUpdate: { fill?: string | undefined; stroke?: string | undefined; strokeWidth?: number | undefined; opacity?: number | undefined; }",
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>.fill",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>.opacity",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>.stroke",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>.strokeWidth",
+          "relationship": "property"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgDocumentSummary",
+      "name": "SvgDocumentSummary",
+      "kind": "typeAlias",
+      "signature": "SvgDocumentSummary: { width: number | null; height: number | null; viewBox: string | null; objectCount: number; }",
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgDocumentSummary.<TypeLiteral:4>.height",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgDocumentSummary.<TypeLiteral:4>.objectCount",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgDocumentSummary.<TypeLiteral:4>.viewBox",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgDocumentSummary.<TypeLiteral:4>.width",
+          "relationship": "property"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgDocumentSummary.<TypeLiteral:4>",
+      "name": "__type",
+      "kind": "unknown"
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgDocumentSummary.<TypeLiteral:4>.height",
+      "name": "height",
+      "kind": "property",
+      "signature": "height: number | null",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgDocumentSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgDocumentSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgDocumentSummary.<TypeLiteral:4>.objectCount",
+      "name": "objectCount",
+      "kind": "property",
+      "signature": "objectCount: number",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgDocumentSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgDocumentSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgDocumentSummary.<TypeLiteral:4>.viewBox",
+      "name": "viewBox",
+      "kind": "property",
+      "signature": "viewBox: string | null",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgDocumentSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgDocumentSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgDocumentSummary.<TypeLiteral:4>.width",
+      "name": "width",
+      "kind": "property",
+      "signature": "width: number | null",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgDocumentSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgDocumentSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgGeometry",
+      "name": "SvgGeometry",
+      "kind": "typeAlias",
+      "signature": "SvgGeometry: { [x: string]: string | number; }"
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgGeometryUpdate",
+      "name": "SvgGeometryUpdate",
+      "kind": "typeAlias",
+      "signature": "SvgGeometryUpdate: { [x: string]: string | number; }"
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgObject",
+      "name": "SvgObject",
+      "kind": "typeAlias",
+      "signature": "SvgObject: SvgObjectSummary & { geometry: SvgGeometry; appearance: SvgAppearance; transform: SvgTransform; text?: { content: string; fontFamily: string; fontSize: number; fontWeight: string; textAnchor: string; }; }",
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>.appearance",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>.geometry",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>.text",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>.transform",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>.id",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>.name",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>.parentId",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>.type",
+          "relationship": "property"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>",
+      "name": "__type",
+      "kind": "unknown"
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>.appearance",
+      "name": "appearance",
+      "kind": "property",
+      "signature": "appearance: { fill: string; stroke: string; strokeWidth: number; opacity: number; }",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>.geometry",
+      "name": "geometry",
+      "kind": "property",
+      "signature": "geometry: { [x: string]: string | number; }",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>.text",
+      "name": "text",
+      "kind": "property",
+      "signature": "text: { content: string; fontFamily: string; fontSize: number; fontWeight: string; textAnchor: string; } | undefined",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>.text.<TypeLiteral:3>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>.text.<TypeLiteral:3>",
+      "name": "__type",
+      "kind": "unknown"
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgObject.<IntersectionType:4>.<TypeLiteral>.transform",
+      "name": "transform",
+      "kind": "property",
+      "signature": "transform: { value: string; }",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgObjectFilter",
+      "name": "SvgObjectFilter",
+      "kind": "typeAlias",
+      "signature": "SvgObjectFilter: { types?: SvgObjectType[]; parentId?: string | null; }",
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectFilter.<TypeLiteral:4>.parentId",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectFilter.<TypeLiteral:4>.types",
+          "relationship": "property"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgObjectFilter.<TypeLiteral:4>",
+      "name": "__type",
+      "kind": "unknown"
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgObjectFilter.<TypeLiteral:4>.parentId",
+      "name": "parentId",
+      "kind": "property",
+      "signature": "parentId: string | null | undefined",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectFilter",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectFilter.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgObjectFilter.<TypeLiteral:4>.types",
+      "name": "types",
+      "kind": "property",
+      "signature": "types: SvgObjectType[] | undefined",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectFilter",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectFilter.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgObjectSummary",
+      "name": "SvgObjectSummary",
+      "kind": "typeAlias",
+      "signature": "SvgObjectSummary: { id: string; type: SvgObjectType; parentId: string | null; name: string; }",
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>.id",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>.name",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>.parentId",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>.type",
+          "relationship": "property"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>",
+      "name": "__type",
+      "kind": "unknown"
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>.id",
+      "name": "id",
+      "kind": "property",
+      "signature": "id: string",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>.name",
+      "name": "name",
+      "kind": "property",
+      "signature": "name: string",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>.parentId",
+      "name": "parentId",
+      "kind": "property",
+      "signature": "parentId: string | null",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>.type",
+      "name": "type",
+      "kind": "property",
+      "signature": "type: \"group\" | \"rect\" | \"circle\" | \"ellipse\" | \"line\" | \"path\" | \"text\"",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObject",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectSummary.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgObjectType",
+      "name": "SvgObjectType",
+      "kind": "typeAlias",
+      "signature": "SvgObjectType: \"group\" | \"rect\" | \"circle\" | \"ellipse\" | \"line\" | \"path\" | \"text\""
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgPlacement",
+      "name": "SvgPlacement",
+      "kind": "typeAlias",
+      "signature": "SvgPlacement: \"front\" | \"back\" | { beforeId: string; } | { afterId: string; }"
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgPlacement.<UnionType:4>.<TypeLiteral>",
+      "name": "__type",
+      "kind": "unknown"
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgShapeInput",
+      "name": "SvgShapeInput",
+      "kind": "typeAlias",
+      "signature": "SvgShapeInput: { type: Exclude<SvgObjectType, \"group\" | \"text\">; id?: string; parentId?: string | null; geometry: SvgGeometry; appearance?: Partial<SvgAppearance>; }",
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgShapeInput.<TypeLiteral:4>.appearance",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgShapeInput.<TypeLiteral:4>.geometry",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgShapeInput.<TypeLiteral:4>.id",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgShapeInput.<TypeLiteral:4>.parentId",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgShapeInput.<TypeLiteral:4>.type",
+          "relationship": "property"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgShapeInput.<TypeLiteral:4>",
+      "name": "__type",
+      "kind": "unknown"
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgShapeInput.<TypeLiteral:4>.appearance",
+      "name": "appearance",
+      "kind": "property",
+      "signature": "appearance: Partial<SvgAppearance> | undefined",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgShapeInput",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgShapeInput.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgShapeInput.<TypeLiteral:4>.geometry",
+      "name": "geometry",
+      "kind": "property",
+      "signature": "geometry: { [x: string]: string | number; }",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgShapeInput",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgShapeInput.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgShapeInput.<TypeLiteral:4>.id",
+      "name": "id",
+      "kind": "property",
+      "signature": "id: string | undefined",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgShapeInput",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgShapeInput.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgShapeInput.<TypeLiteral:4>.parentId",
+      "name": "parentId",
+      "kind": "property",
+      "signature": "parentId: string | null | undefined",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgShapeInput",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgShapeInput.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgShapeInput.<TypeLiteral:4>.type",
+      "name": "type",
+      "kind": "property",
+      "signature": "type: \"rect\" | \"circle\" | \"ellipse\" | \"line\" | \"path\"",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgGeometry",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgObjectType",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgShapeInput",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgShapeInput.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTextInput",
+      "name": "SvgTextInput",
+      "kind": "typeAlias",
+      "signature": "SvgTextInput: { id?: string; parentId?: string | null; x: number; y: number; content: string; appearance?: Partial<SvgAppearance>; fontSize?: number; fontFamily?: string; fontWeight?: string; textAnchor?: \"start\" | \"middle\" | \"end\"; }",
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.appearance",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.content",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.fontFamily",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.fontSize",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.fontWeight",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.id",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.parentId",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.textAnchor",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.x",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.y",
+          "relationship": "property"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>",
+      "name": "__type",
+      "kind": "unknown"
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.appearance",
+      "name": "appearance",
+      "kind": "property",
+      "signature": "appearance: Partial<SvgAppearance> | undefined",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.content",
+      "name": "content",
+      "kind": "property",
+      "signature": "content: string",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.fontFamily",
+      "name": "fontFamily",
+      "kind": "property",
+      "signature": "fontFamily: string | undefined",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.fontSize",
+      "name": "fontSize",
+      "kind": "property",
+      "signature": "fontSize: number | undefined",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.fontWeight",
+      "name": "fontWeight",
+      "kind": "property",
+      "signature": "fontWeight: string | undefined",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.id",
+      "name": "id",
+      "kind": "property",
+      "signature": "id: string | undefined",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.parentId",
+      "name": "parentId",
+      "kind": "property",
+      "signature": "parentId: string | null | undefined",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.textAnchor",
+      "name": "textAnchor",
+      "kind": "property",
+      "signature": "textAnchor: \"start\" | \"middle\" | \"end\" | undefined",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.x",
+      "name": "x",
+      "kind": "property",
+      "signature": "x: number",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>.y",
+      "name": "y",
+      "kind": "property",
+      "signature": "y: number",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgAppearance.<TypeLiteral:4>",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextInput.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTextUpdate",
+      "name": "SvgTextUpdate",
+      "kind": "typeAlias",
+      "signature": "SvgTextUpdate: { content?: string; fontSize?: number; fontFamily?: string; fontWeight?: string; textAnchor?: \"start\" | \"middle\" | \"end\"; }",
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextUpdate.<TypeLiteral:4>.content",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextUpdate.<TypeLiteral:4>.fontFamily",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextUpdate.<TypeLiteral:4>.fontSize",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextUpdate.<TypeLiteral:4>.fontWeight",
+          "relationship": "property"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextUpdate.<TypeLiteral:4>.textAnchor",
+          "relationship": "property"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTextUpdate.<TypeLiteral:4>",
+      "name": "__type",
+      "kind": "unknown"
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTextUpdate.<TypeLiteral:4>.content",
+      "name": "content",
+      "kind": "property",
+      "signature": "content: string | undefined",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextUpdate",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextUpdate.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTextUpdate.<TypeLiteral:4>.fontFamily",
+      "name": "fontFamily",
+      "kind": "property",
+      "signature": "fontFamily: string | undefined",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextUpdate",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextUpdate.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTextUpdate.<TypeLiteral:4>.fontSize",
+      "name": "fontSize",
+      "kind": "property",
+      "signature": "fontSize: number | undefined",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextUpdate",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextUpdate.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTextUpdate.<TypeLiteral:4>.fontWeight",
+      "name": "fontWeight",
+      "kind": "property",
+      "signature": "fontWeight: string | undefined",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextUpdate",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextUpdate.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTextUpdate.<TypeLiteral:4>.textAnchor",
+      "name": "textAnchor",
+      "kind": "property",
+      "signature": "textAnchor: \"start\" | \"middle\" | \"end\" | undefined",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextUpdate",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTextUpdate.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTransform",
+      "name": "SvgTransform",
+      "kind": "typeAlias",
+      "signature": "SvgTransform: { value: string; }",
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>.value",
+          "relationship": "property"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>",
+      "name": "__type",
+      "kind": "unknown"
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>.value",
+      "name": "value",
+      "kind": "property",
+      "signature": "value: string",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransform.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTransformUpdate",
+      "name": "SvgTransformUpdate",
+      "kind": "typeAlias",
+      "signature": "SvgTransformUpdate: { value: string; }",
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransformUpdate.<TypeLiteral:4>.value",
+          "relationship": "property"
+        }
+      ]
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTransformUpdate.<TypeLiteral:4>",
+      "name": "__type",
+      "kind": "unknown"
+    },
+    {
+      "id": "src/svg/svgTypes.ts#SvgTransformUpdate.<TypeLiteral:4>.value",
+      "name": "value",
+      "kind": "property",
+      "signature": "value: string",
+      "meta": {
+        "from": "typeAlias"
+      },
+      "children": [
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransformUpdate",
+          "relationship": "type"
+        },
+        {
+          "id": "src/svg/svgTypes.ts#SvgTransformUpdate.<TypeLiteral:4>",
+          "relationship": "type"
+        }
+      ]
+    }
+  ]
+}
