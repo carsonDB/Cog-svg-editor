@@ -13,11 +13,24 @@ export type SvgAgentSettings = {
   apiKey?: string
 }
 
+type SvgChatSnapshot = {
+  selectedDocument: SvgDocumentRecord | null
+  snapshotImage?: string
+}
+
 export function createSvgChatAgent(args: {
   settings: SvgAgentSettings
   getSelectedDocument: () => SvgDocumentRecord | null
   commitSvg: (documentId: string, svgText: string) => void
 }) {
+  const getSnapshot = (): SvgChatSnapshot => {
+    const selected = args.getSelectedDocument()
+    return {
+      selectedDocument: selected ? { ...selected } : null,
+      snapshotImage: selected ? svgToDataUrl(selected.svgText) : undefined,
+    }
+  }
+
   const cog = createCogCore({
     llm: {
       provider: new OpenRouterProvider(),
@@ -27,8 +40,9 @@ export function createSvgChatAgent(args: {
       },
       roles: {
         chat: { provider: 'openrouter', model: 'openai/gpt-5.4-mini' },
-        execute: { provider: 'openrouter', model: 'google/gemini-3-flash-preview' },
-        text: { provider: 'openrouter', model: 'openai/gpt-5.4-mini' },
+        worker: { provider: 'openrouter', model: 'google/gemini-3-flash-preview' },
+        code: { provider: 'openrouter', model: 'deepseek/deepseek-v4-pro' },
+        text: { provider: 'openrouter', model: 'openai/gpt-5.4-nano' },
       },
     },
     apiSpecs: {
@@ -40,7 +54,51 @@ export function createSvgChatAgent(args: {
     cog,
     namespace: 'cog-svg-editor',
     persistence: true,
+    media: true,
+    debug: true,
     systemPrompt: SVG_CHAT_SYSTEM_PROMPT,
+    versionControl: {
+      getSnapshot,
+      restoreSnapshot: (snapshot) => {
+        const parsed = parseSvgChatSnapshot(snapshot)
+        if (!parsed.selectedDocument) return
+        args.commitSvg(parsed.selectedDocument.id, parsed.selectedDocument.svgText)
+      },
+    },
+  })
+
+  chatAgent.addTool({
+    name: 'get_selected_svg_snapshot',
+    description: 'Load the selected SVG semantic summary, raw SVG size, and a current SVG image snapshot without invoking CodeAgent.',
+    parameters: z.object({}).strict(),
+    callback: async () => {
+      const selected = args.getSelectedDocument()
+      if (!selected) {
+        return {
+          forUser: 'No SVG is selected.',
+          forAI: { selectedDocument: null },
+        }
+      }
+      const summary = new SvgForAI(selected.svgText).getDocument()
+      return {
+        forUser: `Snapshot loaded for "${selected.name}".`,
+        forAI: {
+          selectedDocument: {
+            id: selected.id,
+            name: selected.name,
+            updatedAt: selected.updatedAt,
+            bytes: selected.svgText.length,
+            summary,
+          },
+        },
+        assets: [{
+          name: `${selected.name || 'selected-svg'}-snapshot.svg`,
+          mimeType: 'image/svg+xml',
+          kind: 'image' as const,
+          url: svgToDataUrl(selected.svgText),
+        }],
+      }
+    },
   })
 
   chatAgent.addTool({
@@ -77,6 +135,7 @@ export function createSvgChatAgent(args: {
         commitSvg: args.commitSvg,
       })
       const summary = new SvgForAI(workerResult.svgText).getDocument()
+      const snapshotSvgText = mode === 'write' && workerResult.changed ? workerResult.svgText : sourceText
       return {
         forUser: workerResult.summary,
         forAI: {
@@ -85,6 +144,12 @@ export function createSvgChatAgent(args: {
           changed: mode === 'write' && workerResult.changed,
           summary,
         },
+        assets: [{
+          name: `${selected.name || 'selected-svg'}-snapshot.svg`,
+          mimeType: 'image/svg+xml',
+          kind: 'image' as const,
+          url: svgToDataUrl(snapshotSvgText),
+        }],
         written: mode === 'write' && workerResult.changed
           ? [{ operation: 'edit' as const, name: selected.name }]
           : undefined,
@@ -93,6 +158,22 @@ export function createSvgChatAgent(args: {
   })
 
   return chatAgent
+}
+
+function parseSvgChatSnapshot(value: unknown): SvgChatSnapshot {
+  return z.object({
+    selectedDocument: z.object({
+      id: z.string(),
+      name: z.string(),
+      svgText: z.string(),
+      updatedAt: z.number(),
+    }).nullable(),
+    snapshotImage: z.string().optional(),
+  }).strict().parse(value)
+}
+
+function svgToDataUrl(svgText: string): string {
+  return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svgText)}`
 }
 
 export function commitSvgCandidate(args: {

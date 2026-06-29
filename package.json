@@ -31,7 +31,8 @@
     "check:api-specs": "pnpm run build:api-specs && git diff --exit-code -- src/generated/api-specs"
   },
   "dependencies": {
-    "cog-core": "^0.2.1",
+    "cog-core": "^0.3.0",
+    "linkedom": "^0.18.12",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "zod": "^4.3.5"

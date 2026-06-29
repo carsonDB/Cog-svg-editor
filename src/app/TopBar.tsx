@@ -1,29 +1,27 @@
+import { Button } from '../ui/button'
+
 type TopBarProps = {
   hasSelection: boolean
   onNew: () => void
   onImportText: () => void
   onImportFile: () => void
-  onRename: () => void
-  onDownload: () => void
-  onDelete: () => void
   onSettings: () => void
+  onDashboard: () => void
 }
 
-export function TopBar({ hasSelection, onNew, onImportText, onImportFile, onRename, onDownload, onDelete, onSettings }: TopBarProps) {
+export function TopBar({ hasSelection, onNew, onImportText, onImportFile, onSettings, onDashboard }: TopBarProps) {
   return (
     <header className="topbar">
       <div className="brand">
-        <span className="brand-mark" aria-hidden="true">C</span>
+        <img className="brand-mark" src="/icon.png" alt="" aria-hidden="true" />
         <div><strong>Cog SVG Editor</strong><span>Semantic SVG workspace</span></div>
       </div>
       <nav className="topbar-actions" aria-label="Document actions">
-        <button className="primary" onClick={onNew}>New</button>
-        <button onClick={onImportFile}>Import file</button>
-        <button onClick={onImportText}>Paste SVG</button>
-        <button disabled={!hasSelection} onClick={onRename}>Rename</button>
-        <button disabled={!hasSelection} onClick={onDownload}>Download</button>
-        <button className="danger" disabled={!hasSelection} onClick={onDelete}>Delete</button>
-        <button onClick={onSettings}>Settings / About</button>
+        <Button onClick={onNew}>New</Button>
+        <Button variant="outline" onClick={onImportFile}>Import file</Button>
+        <Button variant="outline" onClick={onImportText}>Paste SVG</Button>
+        <Button variant="ghost" onClick={onDashboard}>Dashboard</Button>
+        <Button variant="secondary" onClick={onSettings}>{hasSelection ? 'Settings' : 'Set API key'}</Button>
       </nav>
     </header>
   )

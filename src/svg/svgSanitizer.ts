@@ -1,4 +1,5 @@
 import type { SvgSanitizeResult } from './svgTypes'
+import { DOMParser as LinkeDOMParser } from 'linkedom'
 
 export const SVG_NAMESPACE = 'http://www.w3.org/2000/svg'
 
@@ -22,7 +23,7 @@ const JAVASCRIPT_PATTERN = /^\s*javascript\s*:/i
 export function parseSvgText(svgText: string): XMLDocument {
   if (!svgText.trim()) throw new Error('SVG source is empty.')
 
-  const document = new DOMParser().parseFromString(svgText, 'image/svg+xml')
+  const document = new RuntimeDOMParser().parseFromString(svgText, 'image/svg+xml') as XMLDocument
   const parserError = document.querySelector('parsererror')
   if (parserError) throw new Error(`Invalid SVG XML: ${parserError.textContent?.trim() || 'parse error'}`)
 
@@ -50,10 +51,17 @@ export function sanitizeSvg(svgText: string): SvgSanitizeResult {
   sanitizeAttributes(root, warnings)
 
   return {
-    svgText: new XMLSerializer().serializeToString(root),
+    svgText: serializeXml(root),
     warnings,
   }
 }
+
+export function serializeXml(node: Node): string {
+  if (typeof XMLSerializer !== 'undefined') return new XMLSerializer().serializeToString(node)
+  return String(node)
+}
+
+const RuntimeDOMParser = (typeof DOMParser !== 'undefined' ? DOMParser : LinkeDOMParser) as typeof DOMParser
 
 function sanitizeAttributes(element: Element, warnings: string[]) {
   for (const attribute of Array.from(element.attributes)) {

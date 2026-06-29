@@ -2,7 +2,7 @@
 
 A compact browser-based SVG editor demo showing how [CogCore](https://github.com/carsonDB/CogCore) can inspect and edit SVG through a semantic application API.
 
-The application is intentionally focused: users manage a small list of SVG documents, preview the selected document, and edit it through a CogCore chat agent. It is a web application and is not published to npm.
+The application is intentionally focused: users manage a small list of SVG documents, preview the selected document, and edit it through a CogCore chat agent. It is the first standalone open-source demo for the CogCore 0.3.x release line. It is a web application and is not published to npm.
 
 ![Cog SVG Editor workspace](./cog-svg-editor.png)
 
@@ -20,7 +20,7 @@ pnpm install
 pnpm dev
 ```
 
-The standalone repository installs the published `cog-core` package declared in `package.json`.
+The standalone repository installs the published `cog-core` package declared in `package.json`. The 0.3.x demo line expects `cog-core@^0.3.0`.
 
 By default, chat sends model requests to `/ai`. Set `VITE_AI_URL` at build time or use **Settings / About** in the app to choose another CogCore relay. An optional relay credential can be stored in the current browser profile; for public deployments, prefer a server-side authenticated relay.
 
@@ -61,6 +61,16 @@ pnpm preview
 Inside the private MoBoard monorepo, the root pnpm override resolves `cog-core` to the sibling `cogCore/` source. The public application manifest remains unchanged and installable on its own.
 
 Application code in this directory must stay self-contained. It must not import from private MoBoard sibling workspaces.
+
+## Public repository release
+
+The public repository target is `carsonDB/cog-svg-editor`. This directory should be mirrored with `git subtree` after the private monorepo changes are committed:
+
+```bash
+git subtree push --prefix svg-editor cog-svg-editor-public main
+```
+
+Before the first public push, run `pnpm test`, `pnpm build`, and `pnpm check:api-specs` in this directory, then verify a clean standalone clone installs `cog-core` from npm rather than a workspace link.
 
 ## Security boundary
 

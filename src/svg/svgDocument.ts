@@ -1,4 +1,4 @@
-import { parseSvgText, sanitizeSvg, SVG_NAMESPACE } from './svgSanitizer'
+import { parseSvgText, sanitizeSvg, serializeXml, SVG_NAMESPACE } from './svgSanitizer'
 import type { SvgObjectType } from './svgTypes'
 
 export const ADDRESSABLE_TYPES = new Set<SvgObjectType>([
@@ -25,7 +25,7 @@ export function normalizeSvg(svgText: string): string {
   const sanitized = sanitizeSvg(svgText)
   const document = parseSvgText(sanitized.svgText)
   ensureStableIds(document)
-  return new XMLSerializer().serializeToString(document.documentElement)
+  return serializeXml(document.documentElement)
 }
 
 export function createSvgDocument(svgText: string): XMLDocument {
@@ -66,7 +66,7 @@ export function createSvgElement(document: XMLDocument, type: SvgObjectType): El
 
 export function serializeSvgDocument(document: XMLDocument): string {
   ensureStableIds(document)
-  return sanitizeSvg(new XMLSerializer().serializeToString(document.documentElement)).svgText
+  return sanitizeSvg(serializeXml(document.documentElement)).svgText
 }
 
 export function createBlankSvg(): string {
